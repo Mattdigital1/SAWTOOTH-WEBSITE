@@ -1,0 +1,1 @@
+<?php $sg_encryption_key = "4rwf0Ykwikf7i9FM2vHRBr3l54xRaekTQnliynKm8mk="; ?>

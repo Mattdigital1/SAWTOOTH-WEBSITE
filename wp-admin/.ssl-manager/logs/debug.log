@@ -1,0 +1,5 @@
+time="2025-06-18T17:53:17-04:00" level=error msg="Error executing CLI: panel credentials not found"
+time="2025-06-18T17:53:26-04:00" level=info msg="Domain sawtoothdesignllc.com is now under management"
+time="2025-06-18T17:53:26-04:00" level=info msg="Starting AutoSSL process..."
+time="2025-06-18T17:53:26-04:00" level=info msg="Result[sawtoothdesignllc.com]"
+time="2025-06-18T17:53:26-04:00" level=info msg="AutoSSL process completed."

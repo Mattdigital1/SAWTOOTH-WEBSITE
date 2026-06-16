@@ -1,0 +1,20 @@
+# WordPress credentials — create this manually on the server
+wp-config.php
+
+# Database dump — import via phpMyAdmin on Hostinger
+softsql.sql
+
+# Backup tool metadata
+softperms.txt
+softver.txt
+wp.26_25345.2026-06-16_12-31-54
+
+# All-in-One WP Migration backups (too large for git)
+wp-content/ai1wm-backups/
+
+# WordPress cache & temp files
+wp-content/cache/
+wp-content/upgrade/
+
+# macOS
+.DS_Store

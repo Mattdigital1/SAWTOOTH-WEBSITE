@@ -1,0 +1,159 @@
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+/* Overall button Font CSS */
+.elementor-button-text, .wpcf7-form-control.wpcf7-submit, .sculpting-text, .footer-font-css {
+    text-shadow: 1px 0 0 currentColor;
+/*     letter-spacing: 2.5px !important;
+    font-weight: 300 !important; */
+}
+/* Overall button Font CSS */
+/* contact page form css */
+.cont-page-form #wpcf7-f675-p17-o1 input::placeholder {
+    position: relative;
+    top: 0;
+    font-weight: 300;
+/* 	text-shadow: 0.5px 0 0 currentColor; */
+}
+.cont-page-form form.wpcf7-form span.wpcf7-list-item 
+{
+    margin-left: 0;
+    display: block;
+}
+.cont-page-form input.wpcf7-form-control.wpcf7-text 
+{
+    width: 100%;
+    display: block;
+}
+.cont-page-form label {
+    width: 100%;
+}
+.cont-page-form span.wpcf7-list-item-label {
+    font-size: 15px;
+    font-family: whyte;
+    line-height: 40px;
+}
+body .cont-page-form input.wpcf7-form-control::placeholder,
+body .cont-page-form input.wpcf7-form-control 
+{
+    overflow: unset !important;
+	height:auto !important;
+	min-height:auto !important;
+	max-height:auto !important;
+}
+body .cont-page-form input.wpcf7-form-control 
+{
+	line-height:28px !important;
+}
+body .cont-page-form input.wpcf7-form-control::placeholder
+{
+/* 	line-height:38px !important; */
+    position:relative;
+    top:4px;
+}
+.cont-page-form [type=checkbox] { 
+  height: 20px;
+  width: 20px;
+  margin-right:10px;
+}
+.cont-page-form .cust-two-fields p {
+    display: flex;
+    gap: 12px;
+}
+.cont-page-form #wpcf7-f675-p17-o1 form.wpcf7-form.init {
+    width: 100% !important;
+}
+.cont-page-form #wpcf7-f675-p17-o1 .cust-two-fields input {
+    width: 100% !important;
+}
+.cont-page-form span.wpcf7-list-item-label {
+    font-weight: 500;
+    color: #000;
+    letter-spacing: 1.5px;
+}
+.cont-page-form  input[type="checkbox"] {
+  accent-color: black;
+}
+
+/* span.elementor-icon-list-text:hover {
+   
+  text-decoration: underline;
+  text-underline-offset: 7px;
+} */
+.elementor-icon-list-item a span:hover {
+	    text-decoration: underline;
+    text-decoration-thickness: 2px;
+	text-underline-offset: 6px;
+
+  
+}
+
+   
+.cont-page-form input[type="checkbox"] {
+         display: inline-block;
+         vertical-align: text-top;
+      }
+}
+/* contact page form css */
+/* testimonial-sec-css */
+.testimonial .elementor-element .swiper .elementor-swiper-button{
+    top:35px;
+}
+.elementor-element .swiper .elementor-swiper-button{
+    top:40% !important;
+}
+/* testimonial-sec-css */
+.testimonial-sec .elementor-element .swiper .elementor-swiper-button-prev {
+    top: 38%;
+}
+
+/* testimonial-sec-css */
+
+/* homepage heading css */
+.cust-img-heading {
+    position: absolute;
+    top: 3%;
+    left: 3.5%;
+}
+/* homepage heading css */
+
+.cont-page-form input[type="checkbox"]
+{
+  -webkit-appearance: none;
+  border-radius: 1px;
+  vertical-align: sub;
+  position: relative;
+  outline: none;
+  border:1px solid #000;
+}
+.cont-page-form input[type="checkbox"]:checked 
+{
+  background-color: #000000;
+  border-color: #000;
+
+}
+.cont-page-form input[type="checkbox"]:after 
+{
+  content: "";
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0;
+  top: 0;
+  background-image: url("data:image/svg+xml;base64,PHN2ZyBoZWlnaHQ9JzMwMHB4JyB3aWR0aD0nMzAwcHgnICBmaWxsPSIjZmZmZmZmIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCIgdmVyc2lvbj0iMS4xIiB4PSIwcHgiIHk9IjBweCI+PHRpdGxlPmljb25fYnlfUG9zaGx5YWtvdjEwPC90aXRsZT48ZGVzYz5DcmVhdGVkIHdpdGggU2tldGNoLjwvZGVzYz48ZyBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMSIgZmlsbD0ibm9uZSIgZmlsbC1ydWxlPSJldmVub2RkIj48ZyBmaWxsPSIjZmZmZmZmIj48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNi4wMDAwMDAsIDI2LjAwMDAwMCkiPjxwYXRoIGQ9Ik0xNy45OTk5ODc4LDMyLjQgTDEwLjk5OTk4NzgsMjUuNCBDMTAuMjI2Nzg5MSwyNC42MjY4MDE0IDguOTczMTg2NDQsMjQuNjI2ODAxNCA4LjE5OTk4Nzc5LDI1LjQgTDguMTk5OTg3NzksMjUuNCBDNy40MjY3ODkxNCwyNi4xNzMxOTg2IDcuNDI2Nzg5MTQsMjcuNDI2ODAxNCA4LjE5OTk4Nzc5LDI4LjIgTDE2LjU4NTc3NDIsMzYuNTg1Nzg2NCBDMTcuMzY2ODIyOCwzNy4zNjY4MzUgMTguNjMzMTUyOCwzNy4zNjY4MzUgMTkuNDE0MjAxNCwzNi41ODU3ODY0IEw0MC41OTk5ODc4LDE1LjQgQzQxLjM3MzE4NjQsMTQuNjI2ODAxNCA0MS4zNzMxODY0LDEzLjM3MzE5ODYgNDAuNTk5OTg3OCwxMi42IEw0MC41OTk5ODc4LDEyLjYgQzM5LjgyNjc4OTEsMTEuODI2ODAxNCAzOC41NzMxODY0LDExLjgyNjgwMTQgMzcuNzk5OTg3OCwxMi42IEwxNy45OTk5ODc4LDMyLjQgWiI+PC9wYXRoPjwvZz48L2c+PC9nPjwvc3ZnPg==");
+  background-size: 40px;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+/* .cont-page-form #wpcf7-f675-p17-o1 .cust-two-fields input {
+    width: 100% !important;
+    overflow: unset!important;
+	 font-size: 15px!important;
+	z-index: 999 !important;
+}
+.cont-page-form input.wpcf7-form-control::placeholder
+{
+    overflow: unset!important;
+	 font-size: 15px!important;
+	z-index: 999 !important;
+} */</style>
+<!-- end Simple Custom CSS and JS -->

@@ -1,0 +1,53 @@
+[22-Oct-2024 17:11:21 UTC] PHP Warning:  Attempt to read property "title" on null in /home/sawtoothdesignll/public_html/wp-includes/class-wp-customize-widgets.php on line 905
+[29-Oct-2024 19:58:31 UTC] PHP Warning:  Undefined array key "editor_post_id" in /home/sawtoothdesignll/public_html/wp-content/plugins/elementor-pro/modules/theme-builder/classes/conditions-manager.php on line 179
+[29-Oct-2024 19:58:31 UTC] PHP Warning:  Undefined array key "editor_post_id" in /home/sawtoothdesignll/public_html/wp-content/plugins/elementor/modules/history/revisions-manager.php on line 363
+[12-Feb-2025 17:50:33 UTC] PHP Warning:  Undefined array key "editor_post_id" in /home/sawtoothdesignll/public_html/wp-content/plugins/elementor/modules/history/revisions-manager.php on line 363
+[12-Feb-2025 19:08:48 UTC] PHP Fatal error:  Uncaught Error: Attempt to assign property "page_template" on null in /home/sawtoothdesignll/public_html/wp-includes/post.php:4935
+Stack trace:
+#0 /home/sawtoothdesignll/public_html/wp-includes/post.php(5162): wp_insert_post()
+#1 /home/sawtoothdesignll/public_html/wp-content/plugins/elementor/includes/db.php(235): wp_update_post()
+#2 /home/sawtoothdesignll/public_html/wp-content/plugins/elementor/core/base/document.php(1369): Elementor\DB->save_plain_text()
+#3 /home/sawtoothdesignll/public_html/wp-content/plugins/elementor/core/base/document.php(859): Elementor\Core\Base\Document->save_elements()
+#4 /home/sawtoothdesignll/public_html/wp-content/plugins/elementor/core/documents-manager.php(550): Elementor\Core\Base\Document->save()
+#5 [internal function]: Elementor\Core\Documents_Manager->ajax_save()
+#6 /home/sawtoothdesignll/public_html/wp-content/plugins/elementor/core/common/modules/ajax/module.php(176): call_user_func()
+#7 /home/sawtoothdesignll/public_html/wp-includes/class-wp-hook.php(324): Elementor\Core\Common\Modules\Ajax\Module->handle_ajax_request()
+#8 /home/sawtoothdesignll/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#9 /home/sawtoothdesignll/public_html/wp-includes/plugin.php(517): WP_Hook->do_action()
+#10 /home/sawtoothdesignll/public_html/wp-admin/admin-ajax.php(192): do_action()
+#11 {main}
+  thrown in /home/sawtoothdesignll/public_html/wp-includes/post.php on line 4935
+[18-Jun-2025 21:53:14 UTC] Binary directory: /home/sawtoothdesignll/bin, Manager path: /home/sawtoothdesignll/bin/ssl-manager
+[18-Jun-2025 21:53:14 UTC] API Base URL: https://externalautossl.service.spaceship.com/api/v1/externalautossl/user
+[18-Jun-2025 21:53:14 UTC] Download URL: https://ssl-manager.s3.amazonaws.com/bin/ssl-manager
+[18-Jun-2025 21:53:16 UTC] Binary directory: /home/sawtoothdesignll/bin, Manager path: /home/sawtoothdesignll/bin/ssl-manager
+[18-Jun-2025 21:53:16 UTC] API Base URL: https://externalautossl.service.spaceship.com/api/v1/externalautossl/user
+[18-Jun-2025 21:53:16 UTC] Download URL: https://ssl-manager.s3.amazonaws.com/bin/ssl-manager
+[18-Jun-2025 21:53:16 UTC] Action received: install
+[18-Jun-2025 21:53:16 UTC] Install action initiated.
+[18-Jun-2025 21:53:16 UTC] Created bin directory: /home/sawtoothdesignll/bin
+[18-Jun-2025 21:53:16 UTC] Downloading manager binary from https://ssl-manager.s3.amazonaws.com/bin/ssl-manager
+[18-Jun-2025 21:53:16 UTC] Trying file_get_contents method
+[18-Jun-2025 21:53:17 UTC] Downloaded manager binary using file_get_contents
+[18-Jun-2025 21:53:17 UTC] Manager installed successfully.
+[18-Jun-2025 21:53:17 UTC] Fetching manager info.
+[18-Jun-2025 21:53:17 UTC] Running command: /home/sawtoothdesignll/bin/ssl-manager info 2>/dev/null
+[18-Jun-2025 21:53:17 UTC] Manager info: Error: Could not get control panel credentials
+{"error": "Error: panel credentials not found"}
+
+[18-Jun-2025 21:53:22 UTC] Binary directory: /home/sawtoothdesignll/bin, Manager path: /home/sawtoothdesignll/bin/ssl-manager
+[18-Jun-2025 21:53:22 UTC] API Base URL: https://externalautossl.service.spaceship.com/api/v1/externalautossl/user
+[18-Jun-2025 21:53:22 UTC] Download URL: https://ssl-manager.s3.amazonaws.com/bin/ssl-manager
+[18-Jun-2025 21:53:22 UTC] Action received: register
+[18-Jun-2025 21:53:22 UTC] Running command: /home/sawtoothdesignll/bin/ssl-manager register -t 'eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6IjFkNmlmTUlzRlpTcU5GTzdkWDBkeTltanBqX21qX1NnZ084bng2ektQTHcifQ.eyJpc3MiOiJodHRwczovL2V4dGVybmFsYXV0b3NzbC5zZXJ2aWNlLnNwYWNlc2hpcC5jb20iLCJuYmYiOjE3NTAyODM1MDIsImlhdCI6MTc1MDI4MzUwMiwiZXhwIjoxNzUwMzY5OTAyLCJhdWQiOlsiZXh0ZXJuYWxhdXRvc3NsIl0sInNjb3BlIjpbImV4dGVybmFsYXV0b3NzbC5leHRlcm5hbGF1dG9zc2wiLCJleHRlcm5hbGF1dG9zc2wudXNlci1pbnRlZ3JhdGlvbi1jcmVhdGUiXSwiY2xpZW50X2lkIjoiZXh0ZXJuYWwtc3NsLWNsaWVudCIsInN1YiI6IjllM2EwMjM4LTFhY2MtNGM5MS05MjkwLTUxOTFhNDg0NzY4MyJ9.Y3LgXK7I_29QkvHcwDEhV2H9hg7nsLYpoyzh1Fa_RZv-PYlKghKxQMe66ouTfNXMkEwe2gXHrqp9oanh4cpf1PRiXFnDgIQibZrWnFHuMAzAmrGPmtwx4r27eiDUTluPqrVH5AEye9wsxdazA9mjxeug9Sz9ndKTuoGmRXmL4oLlQvKkBvUkk76yWM0VHR-gZKkS0gIi27BGMh5pt4E_PCWCJuU_KnE3doR1dWmI5bpl1VlWhey7hOaUFkMeeXFd5c7B54t3OqvVnA_AjJNFwhQxn9iPD63lK4hEdOk2PasXf6kAmz09DTqB1Mp9IjPjm6TfyrM5CtQ6iCUw9tkoxA' -u 'https://externalautossl.service.spaceship.com/api/v1/externalautossl/user/' 2>&1
+[18-Jun-2025 21:53:27 UTC] Registration output: Installing certificate manager
+Vendor registered successfully
+Integrated with control panel successfully
+Setting up cron job
+
+[18-Jun-2025 21:53:27 UTC] Fetching manager info.
+[18-Jun-2025 21:53:27 UTC] Running command: /home/sawtoothdesignll/bin/ssl-manager info 2>/dev/null
+[18-Jun-2025 21:53:27 UTC] Manager info: Control panel credentials found
+Vendor credentials found
+Manager is ready
+
